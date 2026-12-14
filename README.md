@@ -83,7 +83,7 @@ and grow close to real systems.
 
 ## 📫 Connect
 
-- 🌐 Portfolio: https://devxsameer.me
+- 🌐 Portfolio: https://devxsameer.in
 - 💻 GitHub: https://github.com/devxsameer
 - 💼 LinkedIn: https://www.linkedin.com/in/devxsameer/
 - 📧 Email: devxsameer@gmail.com
