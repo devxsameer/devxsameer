@@ -46,7 +46,7 @@ bank mail/SMS parsing, weekly award-chart crawlers, and web subscribe flows.
 A real-world REST API with secure authentication, refresh token rotation,
 role-based access control, cursor-based pagination, and production-ready error handling.
 
-🔗 Live API: https://blogapi.devxsameer.me  
+🔗 Live API: https://blogapi.devxsameer.in
 💻 Code: https://github.com/devxsameer/blog-api
 
 ---
@@ -55,8 +55,8 @@ role-based access control, cursor-based pagination, and production-ready error h
 A production-style blog platform with a public site and role-based admin
 dashboard, built using a pnpm monorepo and a shared, type-safe API client.
 
-🔗 Blog: https://blog.devxsameer.me  
-🔗 Dashboard: https://dashboard.blog.devxsameer.me  
+🔗 Blog: https://blog.devxsameer.in 
+🔗 Dashboard: https://dashboard.blog.devxsameer.in
 💻 Code: https://github.com/devxsameer/blog-platform
 
 ---
@@ -65,7 +65,7 @@ dashboard, built using a pnpm monorepo and a shared, type-safe API client.
 A privacy-first social platform emphasizing role-based permissions,
 viewer-aware queries, and strict authorization rules.
 
-🔗 Live: https://innercircles.devxsameer.me  
+🔗 Live: https://innercircles.devxsameer.in
 💻 Code: https://github.com/devxsameer/inner-circles
 
 ---
